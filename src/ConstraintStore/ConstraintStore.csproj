@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <PackageId>DRC.ConstraintStore</PackageId>
+        <Title>DRC Constraint Store</Title>
+        <Description>Core library for constraint storage and retrieval in distributed systems. Provides interfaces and base functionality for managing constraints across multiple database providers.</Description>
+    </PropertyGroup>
+
+</Project>

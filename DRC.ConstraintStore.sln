@@ -1,8 +1,59 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConstraintStore", "src\ConstraintStore\ConstraintStore.csproj", "{3FA67208-A373-4F9F-97A5-565ECEEE78C4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Providers", "Providers", "{961421CC-A68C-41DF-9672-BB50EDE647EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DRC.ConstraintStore.Tests", "test\DRC.ConstraintStore.Tests\DRC.ConstraintStore.Tests.csproj", "{FBD8BEF8-C267-43F8-98B8-0D8BED1354DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DRC.ConstraintStore.Demo", "samples\DRC.ConstraintStore.Demo\DRC.ConstraintStore.Demo.csproj", "{944972C7-ED43-455C-BD66-2704E31D6713}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DRC.ConstraintStore.MySql", "src\DRC.ConstraintStore.MySql\DRC.ConstraintStore.MySql.csproj", "{4E11541F-2CFC-4F2E-9BAB-D1CD66705B21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DRC.ConstraintStore.PostgreSQL", "src\DRC.ConstraintStore.PostgreSQL\DRC.ConstraintStore.PostgreSQL.csproj", "{4E5E3591-F9B9-46C5-8433-99C54C5D2832}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DRC.ConstraintStore.Sqlite", "src\DRC.ConstraintStore.Sqlite\DRC.ConstraintStore.Sqlite.csproj", "{9D06D71D-52A3-4B94-9F4A-74DE731EDE23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DRC.ConstraintStore.SqlServer", "src\DRC.ConstraintStore.SqlServer\DRC.ConstraintStore.SqlServer.csproj", "{63C22D10-B968-406A-9B79-11C36F10B8BC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FA67208-A373-4F9F-97A5-565ECEEE78C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FA67208-A373-4F9F-97A5-565ECEEE78C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FA67208-A373-4F9F-97A5-565ECEEE78C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FA67208-A373-4F9F-97A5-565ECEEE78C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBD8BEF8-C267-43F8-98B8-0D8BED1354DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBD8BEF8-C267-43F8-98B8-0D8BED1354DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBD8BEF8-C267-43F8-98B8-0D8BED1354DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBD8BEF8-C267-43F8-98B8-0D8BED1354DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{944972C7-ED43-455C-BD66-2704E31D6713}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{944972C7-ED43-455C-BD66-2704E31D6713}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{944972C7-ED43-455C-BD66-2704E31D6713}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{944972C7-ED43-455C-BD66-2704E31D6713}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E11541F-2CFC-4F2E-9BAB-D1CD66705B21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E11541F-2CFC-4F2E-9BAB-D1CD66705B21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E11541F-2CFC-4F2E-9BAB-D1CD66705B21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E11541F-2CFC-4F2E-9BAB-D1CD66705B21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E5E3591-F9B9-46C5-8433-99C54C5D2832}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E5E3591-F9B9-46C5-8433-99C54C5D2832}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E5E3591-F9B9-46C5-8433-99C54C5D2832}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E5E3591-F9B9-46C5-8433-99C54C5D2832}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D06D71D-52A3-4B94-9F4A-74DE731EDE23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D06D71D-52A3-4B94-9F4A-74DE731EDE23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D06D71D-52A3-4B94-9F4A-74DE731EDE23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D06D71D-52A3-4B94-9F4A-74DE731EDE23}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63C22D10-B968-406A-9B79-11C36F10B8BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63C22D10-B968-406A-9B79-11C36F10B8BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63C22D10-B968-406A-9B79-11C36F10B8BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63C22D10-B968-406A-9B79-11C36F10B8BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4E11541F-2CFC-4F2E-9BAB-D1CD66705B21} = {961421CC-A68C-41DF-9672-BB50EDE647EF}
+		{4E5E3591-F9B9-46C5-8433-99C54C5D2832} = {961421CC-A68C-41DF-9672-BB50EDE647EF}
+		{9D06D71D-52A3-4B94-9F4A-74DE731EDE23} = {961421CC-A68C-41DF-9672-BB50EDE647EF}
+		{63C22D10-B968-406A-9B79-11C36F10B8BC} = {961421CC-A68C-41DF-9672-BB50EDE647EF}
 	EndGlobalSection
 EndGlobal

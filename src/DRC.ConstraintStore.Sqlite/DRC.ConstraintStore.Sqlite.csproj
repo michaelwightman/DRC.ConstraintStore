@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <PackageId>DRC.ConstraintStore.Sqlite</PackageId>
+        <Title>DRC Constraint Store - SQLite Provider</Title>
+        <Description>SQLite provider for DRC.ConstraintStore. Enables constraint storage and retrieval using SQLite databases.</Description>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Dapper" Version="2.1.66" />
+        <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\ConstraintStore\ConstraintStore.csproj" />
+    </ItemGroup>
+
+</Project>
